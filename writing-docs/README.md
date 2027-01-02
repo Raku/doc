@@ -31,5 +31,5 @@ For specific topics, please see:
 
 The preferred mechanism for submitting content is [pull requests](https://github.com/Raku/doc/pulls).
 
-When submitting a PR, please ensure that you've run `make xtest` for any modified files. See [Testing.md](Testing.md)
+When submitting a PR, please ensure that you've run `make xtest` for any modified files. See [Testing.md](TESTING.md)
 for more details.
